@@ -6,8 +6,9 @@
       <class name="com.cfn.runner.LoginRun">
         <methods>
           <include name="setUpClass"/>
-          <include name="runScenario" invocation-numbers="0"/>
+          <include name="runScenario" invocation-numbers="2"/>
           <include name="tearDownClass"/>
+          <include name="beforeTest"/>
         </methods>
       </class> <!-- com.cfn.runner.LoginRun -->
     </classes>

@@ -20,7 +20,7 @@ https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <groupId>org.testng</groupId>
     <artifactId>testng</artifactId>
     <version>7.11.0</version>
-    <scope>test</scope>
+    <scope>compile</scope>
     </dependency>
     
     <!-- https://mvnrepository.com/artifact/io.cucumber/cucumber-java -->
@@ -43,6 +43,21 @@ https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <artifactId>cucumber-testng</artifactId>
     <version>7.31.0</version>
 </dependency>
+
+<!-- https://mvnrepository.com/artifact/tech.grasshopper/extentreports-cucumber7-adapter -->
+<dependency>
+    <groupId>tech.grasshopper</groupId>
+    <artifactId>extentreports-cucumber7-adapter</artifactId>
+    <version>1.14.0</version>
+</dependency>
+
+<!-- https://mvnrepository.com/artifact/com.aventstack/extentreports -->
+<dependency>
+    <groupId>com.aventstack</groupId>
+    <artifactId>extentreports</artifactId>
+    <version>5.1.2</version>
+</dependency>
+
 
   </dependencies>
 </project>

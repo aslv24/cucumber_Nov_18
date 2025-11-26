@@ -1,38 +1,34 @@
 package com.cfn.StepDefinition;
 
-import java.time.Duration;
-
 import org.openqa.selenium.By;
-import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
-import org.openqa.selenium.chrome.ChromeDriver;
 
-import io.cucumber.java.en.Given;
+import com.cfn.base.BaseClass;
+
 import io.cucumber.java.en.Then;
 import io.cucumber.java.en.When;
 
-public class LoginSteps {
-
-	WebDriver driver;
-
-	@Given("the user is on the OrangeHRM login page")
-	public void theUserIsOnTheOrangeHRMLoginPage() {
-		driver = new ChromeDriver();
-		driver.manage().window().maximize();
-		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
-		driver.get("https://opensource-demo.orangehrmlive.com/web/index.php/auth/login");
+public class LoginSteps extends BaseClass{
+	
+	
+	@Then("the user should see page title")
+	public void theUserShouldSeePageTitle() {
 		System.out.println(driver.getTitle());
+	}
+	@Then("the user should see page URL")
+	public void theUserShouldSeePageURL() {
 		System.out.println(driver.getCurrentUrl());
 	}
-
-	@When("the user enters username and password")
-	public void theUserEntersUsernameAndPassword() {
+	
+	@When("the user enters username as {string} and password as {string}")
+	public void theUserEntersUsernameAsAndPasswordAs(String username, String password) {
 		WebElement usernameField = driver.findElement(By.name("username"));
 		WebElement passwordField = driver.findElement(By.name("password"));
 
-		usernameField.sendKeys("Admin");
-		passwordField.sendKeys("admin123");
+		usernameField.sendKeys(username);
+		passwordField.sendKeys(password);
 	}
+
 
 	@When("clicks the login button")
 	public void clicksTheLoginButton() {
@@ -43,7 +39,7 @@ public class LoginSteps {
 
 	@Then("the user should see the dashboard")
 	public void theUserShouldSeeTheDashboard() {
-	    WebElement dashboardIcon = driver.findElement(By.xpath("//h6[text()='Dashboard']"));
+	    WebElement dashboardIcon = driver.findElement(By.xpath("//u6[text()='Dashboard']"));
 	    System.out.println(dashboardIcon.isDisplayed());
 
 	}

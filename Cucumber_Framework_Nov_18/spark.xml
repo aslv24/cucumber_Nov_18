@@ -1,0 +1,10 @@
+<extentreports>
+	<configuration>
+		<theme>standard</theme>
+		<encoding>UTF-8</encoding>
+		<protocol>https</protocol>
+		<documentTitle>Cucumber Project</documentTitle>
+		<reportName>Automation Results</reportName>
+		<timeStampFormat>MMM dd, yyyy HH:mm:ss</timeStampFormat>
+	</configuration>
+</extentreports>
